@@ -13,12 +13,12 @@ int main() {
 
         creditCard[strcspn(creditCard, "\n")] = 0;
 
-        validInput = 1;  
+        validInput = 1;
         int digitCount = 0;
 
         for (int i = 0; i < strlen(creditCard); i++) {
-            if (!isdigit(creditCard[i])) { 
-                validInput = 0; 
+            if (!isdigit(creditCard[i])) {
+                validInput = 0;
                 break;
             } else {
                 digitCount++;
@@ -62,15 +62,15 @@ int main() {
 
         if (firstDigit == 4 && (length == 13 || length == 16 || length == 19)) {
             printf("VISA\n");
-        } 
+        }
         else if ((firstTwo >= 51 && firstTwo <= 55 || (firstFour >= 2221 && firstFour <= 2720)) && length == 16) {
-            printf("MasterCard\n");
+            printf("MASTERCARD\n");
         }
         else if ((firstTwo == 34 || firstTwo == 37) && length == 15) {
             printf("AMEX\n");
         }
         else {
-            printf("Unknown\n");
+            printf("INVALID\n");
         }
 
     } else {
